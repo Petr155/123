@@ -1,0 +1,7 @@
+export { default as Home } from './Home.vue'
+export { default as Proposals } from './Proposals.vue'
+export { default as ProposalDetail } from './ProposalDetail.vue'
+export { default as Voting } from './Voting.vue'
+export { default as Profile } from './Profile.vue'
+export { default as Admin } from './Admin.vue'
+export { default as NotFound } from './NotFound.vue'
